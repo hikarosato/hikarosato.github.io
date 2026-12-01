@@ -1119,8 +1119,8 @@ details > *:not(summary) {
 			
 				<h3 id="ue-aes">AES захист та sig файли</h3>
 				
-					<p>Для швидкого пошуку AES-ключа зручно користуватися сайтом <b><a target="_blank" href="https://illusory.dev/aesdumpster/">AES Dumpster</a></b>.</p>
-						<img src="ue/aes.png" width="600" alt="">
+					<p>Для швидкого пошуку AES-ключа зручно використовувати <b><a target="_blank" href="https://github.com/hikarosato/Leviathan">Leviathan</a></b>. Також можна користуватися сайтом <b><a target="_blank" href="https://illusory.dev/aesdumpster/">AES Dumpster</a></b>, але останнім часом він почав хибити, до того ж відсутня підтримка <b>5.4-5.8 UE</b>.</p>
+						<img src="ue/leviathan.png" width="600" alt="">
 					<p style="text-indent: 1em;">Якщо у вашій грі використовується <b>AES</b>-захист разом із <b>.sig</b> файлами у теці <b>Paks</b>, скористайтеся інструментом <b><a target="_blank" href="https://github.com/rm-NoobInCoding/UniversalSigBypasser">Unreal Engine Signature Check Bypasser</a></b> (один з авторів українець). Його потрібно розпаковувати у теку <b>Binaries/Win64</b> поряд з <b>.exe</b>, так, <u>обидва</u> <b>.dll</b> та <b>.asi</b>. Якщо на вашій грі це не спрацювало, створіть <b>issue</b> в репозиторії авторів щодо цього.</p>
 						<img src="ue/sig.png" width="300" alt="">
 					<p style="text-indent: 1em;">Це дозволить завантажувати сторонні <b>pak</b> файли грою без необхідності ручного прописування <b>-fileopenlog</b> у «Параметрах запуску» властивостей гри в <b>Steam</b>.</p>
@@ -1469,6 +1469,8 @@ details > *:not(summary) {
 				<li><b><a target="_blank" href="tools/uFontTool.exe">uFontTool 1.1</a></b> — авторський інструмент для роботи з <b>ufont</b> файлами починаючи з <b>Unreal Engine 5.6</b>.</li>
 				
 				<li><b><a target="_blank" href="tools/LocMetaTool.exe">LocMetaTool 1.1</a></b> — авторський інструмент для роботи з <b>locmeta</b> файлами. Підтримується перетягування <b>locmeta/json</b>, конвертація між <b>0, 1</b> і <b>2</b> версіями.</li>
+				
+				<li><b><a target="_blank" href="https://github.com/hikarosato/Leviathan">Leviathan</a></b> — авторський інструмент для пошуку <b>AES</b> ключа <b>Unreal Engine</b> ігор.</li>
 				
 				</ul>
 			<h2>Поради</h2>
