@@ -1008,7 +1008,7 @@ details > *:not(summary) {
 		<main>
 			<h1 id="start">Створення українізатора 2.0</h1>
 				<p style="text-indent: 1em;">Цей посібник створений як розширення <b><a target="_blank" href="https://ukrainizer.netlify.app">посібника piggsy</a></b>. Він не повторює інформацію, а розширює її прикладами й новими інструментами. Рекомендується ознайомитися з <b>обома</b> посібниками. Усе, що описано в цьому посібнику, засноване на власному досвіді автора.
-				<br><br>Останні зміни: <b>02.10.2026</b>
+				<br><br>Останні зміни: <b>05.12.2026</b>
 				<br>Telegram: <b><a target="_blank" href="https://t.me/Halytskyi_Rozbyshaka">канал</a></b>
 				<br>Discord: <b><a target="_blank" href="https://discord.gg/6SuKFpRaq9">сервер</a></b></p>
 				
@@ -1079,21 +1079,19 @@ details > *:not(summary) {
 									<img src="unity/text-6.png" width="380" alt="">
 								</div>
 								
-								<br><p style="text-indent: 1em;">Використовуйте авторський інструмент <b><a target="_blank" href="https://github.com/hikarosato/ULT">ULT</a></b>, який підтримує шістнадцять структур JSON MonoBehaviour. Перекладайте текст прямо в програмі або експортуйте з неї в <b>CSV</b> чи <b>TXT</b> для перекладу деінде:</p>
-								<img src="unity/ult.png" style="max-width: 1000px; height: auto;" alt="">
+								<br><p style="text-indent: 1em;">Використовуйте авторський інструментарій <b><a target="_blank" href="#tools">Kraken</a></b>, який підтримує <b>17</b> структур <b>MonoBehaviour</b>. Перекладайте текст прямо в програмі або експортуйте з неї в <b>CSV</b> чи <b>TXT</b> для перекладу деінде:</p>
+								<img src="ue/kraken.png" style="max-width: 1000px; height: auto;" alt="">
 							</ul>
 					</ul>
 				<h3 id="unity-import">Імпорт</h3>
 				
 					<p>❗️ <b>Увага:</b> Якщо ви досі використовуєте <b>UABEA</b> для роботи з <b>assets</b> та <b>bundle</b>, майте на увазі: в програми є баг, через який <b>json</b> може імпортуватися <b>некоректно</b> з першого разу. Завжди перевіряйте файл за допомогою кнопки <b>View Data</b>. Якщо з’являється повідомлення <b>Asset failed to deserialize</b> — повторіть імпорт <b>json</b>.</p>
 						<img src="unity/text-3.png" width="600" alt="">
-					<p style="text-indent: 1em;">Новий інструмент <b><a href="https://github.com/nesrak1/UABEANext">UABEANext</a></b> позбавлений цієї проблеми — імпортування завжди проходить успішно. Також можна використовувати авторський консольний інструмент <b><a href="#tools">UnityCLI</a></b>. Його можливості:</p>
-					<img src="unity/unitycli.png" width="350" alt="">
-					
+					<p style="text-indent: 1em;"><b><a href="https://github.com/nesrak1/UABEANext">UABEANext</a></b> позбавлений цієї проблеми — імпортування завжди проходить успішно.
 				<h3 id="unity-catalog">bundle, unity3d та catalog.*</h3>
 				
 					<p style="text-indent: 1em;">Для патчингу <b>catalog.json</b> чи <b>catalog.bin</b> використовуйте покращений мною інструмент <b><a target="_blank" href="tools/CatalogTool.exe">CatalogTool</a></b>, у якому виправлено роботу з бандлами, що містять символи <b>#</b> у назвах, та додано функцію <b>Drag & Drop</b> для патчингу без ручного введення шляху. Це консольна утиліта, просто перетягніть <b>catalog.json/.bin</b> на <b>.exe</b> програми. Або використовуйте <b>python</b> скрипт <b><a target="_blank" href="tools/Unity_Catalog_Patcher_NooB.zip">Unity Catalog Patcher від NooB</a></b>.</p>
-					<p><b style="color: red;">Увага:</b> <b>UABEANext</b> поки не підтримує компресію <b>bundle</b> і <b>unity3d</b> контейнерів, тому використовуйте старий <b><a target="_blank" href="https://github.com/nesrak1/UABEA">UABEA</a></b> або <b><a href="#tools">UnityCLI</a></b>:</p>
+					<p><b style="color: red;">Увага:</b> <b>UABEANext</b> поки не підтримує компресію <b>bundle</b> і <b>unity3d</b> контейнерів, тому використовуйте старий <b><a target="_blank" href="https://github.com/nesrak1/UABEA">UABEA</a></b>:</p>
 						<div style="display: flex; gap: 10px; flex-wrap: wrap;">
 							<img src="unity/compress.png" style="max-width: auto; height: 200px;" alt="">
 							<img src="unity/compress2.png" style="max-width: auto; height: 180px;" alt="">
@@ -1109,9 +1107,14 @@ details > *:not(summary) {
 					
 				<h3 id="unity-ua">Неофіційна українська мова</h3>
 				
-				<p>Для додавання української як окремої в <b>MonoBehaviour</b> файли з масивами було написано власний інструмент <b><a target="_blank" href="tools/ArrayLanguageTool.exe">Array Language Tool</a></b>.</p>
-					<img src="unity/alt.png" width="350" alt="">
-				<p>Її слід використовувати в поєднанні з <b><a target="_blank" href="https://hikarosato.github.io/array/">Unity Localization Tool</a></b>:</p>
+				<p>Для додавання української як окремої в <b>MonoBehaviour</b> файли з масивами використовуйте <b><a target="_blank" href="#tools">Kraken</a></b>.</p>
+				
+						<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+							<img src="unity/krakenJsonLang.png" style="max-width: auto; height: 400px;" alt="">
+							<img src="unity/krakenJsonLang2.png" style="max-width: auto; height: 400px;" alt="">
+						</div>
+
+				<p>Демонстрація як додавалася окрема мова раніше із використанням <b><a target="_blank" href="#tools">Array Language Tool</a></b> та <b><a target="_blank" href="https://hikarosato.github.io/array/">Unity Localization Tool</a></b>, знадобиться для загального розуміння:</p>
 				<video width="1100" controls style="background: #0a0a0a; filter: none; opacity: 1;"><source src="unity/alt.mp4" type="video/mp4">Ваш браузер не підтримує відтворення відео.</video>
 				<p>Додатково може знадобитися додавання нового рядка з <b>ID</b> з назвою нашої мови у багатомовний <b>MonoBehaviour</b> і/або редагування <b>.dll</b> в залежності від гри.</p>
 				
@@ -1119,22 +1122,27 @@ details > *:not(summary) {
 			
 				<h3 id="ue-aes">AES захист та sig файли</h3>
 				
-					<p>Для швидкого пошуку AES-ключа зручно використовувати <b><a target="_blank" href="https://github.com/hikarosato/Leviathan">Leviathan</a></b>. Також можна користуватися сайтом <b><a target="_blank" href="https://illusory.dev/aesdumpster/">AES Dumpster</a></b>, але останнім часом він почав хибити, до того ж відсутня підтримка <b>5.4-5.8 UE</b>.</p>
+					<p>Для швидкого пошуку AES-ключа зручно використовувати <b><a target="_blank" href="https://github.com/hikarosato/Leviathan">Leviathan</a></b>. Також можна користуватися сайтом <b><a target="_blank" href="https://illusory.dev/aesdumpster/">AES Dumpster</a></b>, але останнім часом він почав хибити, до того ж відсутня підтримка патернів <b>5.4-5.8 UE</b>, валідація на реальному <b>pak</b> файлі й пошук у запущеному процесі та дампі пам’яті.</p>
+					
 						<img src="ue/leviathan.png" width="600" alt="">
+						
 					<p style="text-indent: 1em;">Якщо у вашій грі використовується <b>AES</b>-захист разом із <b>.sig</b> файлами у теці <b>Paks</b>, скористайтеся інструментом <b><a target="_blank" href="https://github.com/rm-NoobInCoding/UniversalSigBypasser">Unreal Engine Signature Check Bypasser</a></b> (один з авторів українець). Його потрібно розпаковувати у теку <b>Binaries/Win64</b> поряд з <b>.exe</b>, так, <u>обидва</u> <b>.dll</b> та <b>.asi</b>. Якщо на вашій грі це не спрацювало, створіть <b>issue</b> в репозиторії авторів щодо цього.</p>
+					
 						<img src="ue/sig.png" width="300" alt="">
+						
 					<p style="text-indent: 1em;">Це дозволить завантажувати сторонні <b>pak</b> файли грою без необхідності ручного прописування <b>-fileopenlog</b> у «Параметрах запуску» властивостей гри в <b>Steam</b>.</p>
 					<p>❗️ <b>Не забудьте додати .dll, .asi файли та файл із ліцензією (❗️ ОБОВ’ЯЗКОВО ❗️) у архів разом із перекладом для решти гравців, або ж додайте посилання на Unreal Engine Signature Check Bypasser для окремого завантаження.</b> ❗️</p>
 					
 				<h3 id="ue-text">Текст</h3>
 				
-					<p style="text-indent: 1em;">Для перекладу <b>locres</b> файлів використовуйте <b><a href="https://github.com/Snoozeds/UnrealLocresEditor">UnrealLocresEditor</a></b> або його консольний варіант <b><a href="https://github.com/akintos/UnrealLocres">UnrealLocres</a></b>. Для перекладу <b>uasset</b> і <b>umap</b> файлів використовуйте авторський інструмент <b><a href="#tools">UELT</a></b>, або кривий і багований <b><a href="https://github.com/rm-NoobInCoding/UassetLocalize">UassetLocalize</a></b>, ще варіант мій старий форк <b><a target="_blank" href="#tools">UE Localization Tool 2.8.6</a></b> (не рекомендую, з перелічених у спойлерах причин).</p>
-					<p style="text-indent: 1em;">Також текст із певних структур <b>uasset</b> та <b>umap</b> файлів можна перенести в <b>locres</b> для зручності і збереження сумісності перекладу з оновленнями гри, що й було зроблено з українізатором <b><a target="_blank" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3743109444">Fatekeeper від Sent_Dez</a></b>. Детальніше розписано в документації <b>UELT</b>.</p>
-					<img src="ue/uelt.png" width="1200" alt="">
+					<p style="text-indent: 1em;">Для перекладу <b>locres</b>, <b>uasset</b> і <b>umap</b> файлів використовуйте авторський інструмент <b><a href="#tools">Kraken</a></b>. Також текст із певних структур <b>uasset</b> та <b>umap</b> файлів можна перенести у <b>locres</b> для зручності і збереження сумісності перекладу з оновленнями гри, що й було зроблено з українізатором <b><a target="_blank" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3743109444">Fatekeeper від Sent_Dez</a></b>. Детальніше розписано в документації <b>Kraken</b>.</p>
+					
+					<img src="ue/kraken-locres.png" width="900" alt="">
 					
 				<h3 id="ue-map">Usmap/jmap/jmap.gz для uasset/umap файлів</h3>
  					<p style="text-indent: 1em;">Спробуйте переглянути випадковий <b>uasset/umap</b> у <b><a target="_blank" href="https://github.com/4sval/FModel">FModel</a></b>. Якщо з’явиться повідомлення <b>...but mapping file is missing...</b> — вам потрібен <b>usmap/jmap/jmap.gz</b>.</p>
-					<p style="text-indent: 1em;"><b style="color: red;">Що це таке:</b> Цей файл містить усі структури гри для правильного відкриття та редагування <b>uasset/umap</b>, <b>usmap</b> є старою бінарною версією, коли <b>jmap</b> є новою альтернативою у вигляді <b>JSON</b> файлу, <b>jmap.gz</b> є його стисненим варіантом в архіві. Практично обов’язковий у <b>Unreal Engine 5</b>, іноді потрібен у <b>4-х</b> версіях, тому й важливо перевіряти шляхом передогляду випадкового <b>uasset</b> у <b>FModel'і</b>.</p>
+					<p style="text-indent: 1em;"><b style="color: red;">Що це таке:</b> Цей файл містить усі структури гри для правильного відкриття й редагування <b>uasset/umap</b>, <b>usmap</b> є старою бінарною версією, коли <b>jmap</b> є новою альтернативою у вигляді <b>JSON</b> файлу, <b>jmap.gz</b> є його стисненим варіантом в архіві. Практично обов’язковий у <b>Unreal Engine 5</b>, іноді потрібен у <b>4-х</b> версіях, тому й важливо перевіряти шляхом передогляду випадкового <b>uasset</b> у <b>FModel'і</b>.</p>
+					
  						<img src="ue/check-usmap.png" width="1200" alt="">
 						
 				<h4>Варіанти отримання usmap/jmap/jmap.gz</h4>
@@ -1167,8 +1175,8 @@ details > *:not(summary) {
 					
 					<p style="text-indent: 1em;"><b style="color: red;">Увага:</b> Для ігор на <b>5.7</b> версії <b>Unreal Engine</b> потрібно розпаковувати з <b><u>обов’язковим</u></b> аргументом <b>--version UE5_7</b>, інакше асети конвертуватимуться як з <b>5.6</b> версії і не відкриватимуться <b>коректно</b>.</p>
 					
-				<h4>Правильний переклад uasset/umap на прикладі UELT</h4>
-					<p>Раніше ми отримали <b>usmap/jmap/jmap.gz</b>, тепер маємо <b>uasset/umap+uexp</b>. Далі використовуємо <b><a href="#tools">UELT</a></b>, відкриваємо <b>uasset/umap</b> та підтягуємо <b>usmap/jmap/jmap.gz</b>:</p>
+				<h4>Правильний переклад uasset/umap на прикладі Kraken</h4>
+					<p>Раніше ми отримали <b>usmap/jmap/jmap.gz</b>, тепер маємо <b>uasset/umap з uexp</b>. Далі використовуємо <b><a href="#tools">Kraken</a></b>, відкриваємо <b>uasset/umap</b> та підтягуємо <b>usmap/jmap/jmap.gz</b>:</p>
 					
 						<img src="ue/uelt_uasset.png" width="auto" alt="">
 						
@@ -1323,42 +1331,22 @@ details > *:not(summary) {
 			
 			<h2 id="tools">Інструменти</h2>
 				<h4>Загальні</h4>
+				
 				<ul>
 				
 				<li><b><a target="_blank" href="tools/XJV.exe">XJV 1.0.1</a></b> — авторський інструмент для масової перевірки коректності <b>XML</b> і <b>JSON</b> файлів. Підтримується рекурсивне сканування вказаної теки, <b>XML</b> і <b>JSON</b> структури у <b>TXT</b> форматі, експортовані через <b>UABEANext</b> чи <b>UABEA</b> як <b>TextAsset</b>, експорт звіту з помилками у <b>TXT</b>, відкриття файлу у Провіднику подвійним натисканням рядка в таблиці. Підтримується <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (Через <b>Proton</b>).</li>
 				
-				<li><b><a target="_blank" href="tools/Kraken.zip">Kraken 1.1.1</a></b> — авторський універсальний інструментарій для редагування <b>10 форматів файлів</b> і <b>59+ різновидів структур</b>, об’єднує функціонал <b>UELT</b> та <b>ULT</b>. Вихідний код <b>закритий</b>. Єдина мережева активність — перевірка оновлень під час кожного запуску (вимикається через прапорець у налаштуваннях). Уся потрібна документація знаходиться у меню <b>? > Про програму</b>. Підтримується <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (через <b>Proton</b>, без оновлень).<br>Підтримка та зворотний зв’язок: <b><a target="_blank" href="https://t.me/Halytskyi_Rozbyshaka">Telegram канал</a></b>, <b><a target="_blank" href="https://discord.gg/6SuKFpRaq9">Discord сервер</a></b>.
-				<img src="ue/kraken.png" width="1050" alt="">
-				</li>
+				<li><b><a target="_blank" href="tools/Kraken.zip">Kraken 1.1.1</a></b> — авторський універсальний інструментарій для редагування <b>10 форматів файлів</b> і <b>59+ різновидів структур</b>, об’єднує функціонал <b>UELT</b> та <b>ULT</b>. Вихідний код <b>закритий</b>. Єдина мережева активність — перевірка оновлень під час кожного запуску (вимикається через прапорець у налаштуваннях). Уся потрібна документація знаходиться у меню <b>? > Про програму</b>. Підтримується <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (через <b>Proton</b>, без оновлень).<br>Підтримка та зворотний зв’язок: <b><a target="_blank" href="https://t.me/Halytskyi_Rozbyshaka">Telegram канал</a></b>, <b><a target="_blank" href="https://discord.gg/6SuKFpRaq9">Discord сервер</a></b>.</li>
 				
 				</ul>
 				
-				<h4>Unity</h4>
-				<ul>
-				<li><b><a target="_blank" href="/atlas/">Atlas MonoBehaviour Merger 1.4</a></b> — авторський інструмент для зручного об’єднання згенерованих гліфів з оригінальним <b>MonoBehaviour</b> файлом шрифту.</li>
-				<li><b><a target="_blank" href="/array/">Unity Localization Tool 4.4.1</a></b> — авторський інструмент для зручного перекладу і роботи з <b>MonoBehaviour</b> файлами.
+				<h4>Орієнтовані на Unity</h4>
 				
-					<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Остання публічна версія</strong>
-							Можливі баги з імпортом тексту з <b>JSON</b> (виправлено в <b>ULT</b>).
-						</div>
-					</div>
-				</li>
+				<ul>
+				
+				<li><b><a target="_blank" href="/atlas/">Atlas MonoBehaviour Merger 1.4</a></b> — авторський інструмент для зручного об’єднання згенерованих гліфів з оригінальним <b>MonoBehaviour</b> файлом шрифту.</li>
 				
 				<li><b><a target="_blank" href="tools/CatalogTool.exe">CatalogTool 1.2</a></b> — власний форк <b><a target="_blank" href="https://github.com/c0re100/CatalogTool">CatalogTool</a>.</b> Додав підтримку <b>Drag & Drop</b> для <b>json</b> і <b>bin</b> каталогів. Виправив патчинг бандлів, що містять символи <b>#</b> у назвах.</li>
-
-				<li><b><a target="_blank" href="tools/ArrayLanguageTool.exe">Array Language Tool 1.4</a></b> — авторський інструмент для зручного додавання і видалення мов з багатомовних масивів <b>MonoBehaviour</b> файлу.
-				
-					<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Підтримку припинено</strong>
-							Напрацювання об’єднано з новим інструментом <b>ULT</b>.
-						</div>
-					</div>
-				</li>
 				
 				<li><b>UnityCLI</b> — авторський консольний інструмент для пакетного й гнучкого експорту/імпорту будь-яких типів асетів, <b>потрібних для локалізації</b>, у тому числі аудіо та відео, кращої компресії <b>unity3d</b> та <b>bundle</b> та пошуку тексту. Підтримуватись буде <b>Windows</b> (мінімум <b>Windows 10 1607</b>).
 					<div class="warning-box allowed">
@@ -1370,77 +1358,49 @@ details > *:not(summary) {
 					</div>
 				</li>
 				
-				<li><b><a target="_blank" href="https://github.com/hikarosato/ULT">ULT</a></b> — авторський інструмент, наступник <b>Unity Localization Tool</b>. Підтримується робота у вкладках, розширено і виправлено попередній функціонал, робота з <b>16-ма</b> видами <b>MonoBehaviour</b> файлів. Підтримуватись буде <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (Обмежена підтримка через <b>Proton</b>).
-				
-					<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Підтримку припинено</strong>
-							Напрацювання об’єднано з новим інструментарієм <b>Kraken</b>.
-						</div>
-					</div>
+					<details>
+						<summary>Застарілі інструменти</summary>
+						<p>
+							<li><b><a target="_blank" href="/array/">Unity Localization Tool 4.4.1</a></b> — авторський інструмент для зручного перекладу і роботи з <b>MonoBehaviour</b> файлами.
+							
+								<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Остання публічна версія</strong>
+										Можливі баги з імпортом тексту з <b>JSON</b> (виправлено в <b>ULT</b>).
+									</div>
+								</div>
+							</li>
+						
+							<li><b><a target="_blank" href="tools/ArrayLanguageTool.exe">Array Language Tool 1.4</a></b> — авторський інструмент для зручного додавання і видалення мов з багатомовних масивів <b>MonoBehaviour</b> файлу.
+								<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Підтримку припинено</strong>
+										Напрацювання об’єднано з новим інструментом <b>ULT</b>.
+									</div>
+								</div>
+							</li>
+						
+							<li><b><a target="_blank" href="https://github.com/hikarosato/ULT">ULT</a></b> — авторський інструмент, наступник <b>Unity Localization Tool</b>. Підтримується робота у вкладках, розширено і виправлено попередній функціонал, робота з <b>16-ма</b> видами <b>MonoBehaviour</b> файлів. Підтримуватись буде <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (Обмежена підтримка через <b>Proton</b>).
+								<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Підтримку припинено</strong>
+										Напрацювання об’єднано з новим інструментарієм <b>Kraken</b>.
+									</div>
+								</div>
+							</li>
 					
-				</li>
+						</p>
+					</details>
 				
 				</ul>
-				<h4>Unreal Engine</h4>
+				
+				<h4>Орієнтовані на Unreal Engine</h4>
+				
 				<ul>
-				<li><b><a target="_blank" href="tools/UELocalizationTool.exe">UE Localization Tool 2.8.6</a></b> — власний форк <b><a target="_blank" href="https://github.com/amrshaheen61/UE4LocalizationsTool">UE4LocalizationsTool</a></b> зі швидшою роботою, виправленням помилок і новим функціоналом.</li>
-				
-					<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Підтримку форку припинено</strong>
-							Подальше використання на свій страх і ризик.
-						</div>
-					</div>
-					
-					<details>
-						<summary>Деталі форку</summary>
-						<p>
-							<li>Змінив бібліотеку для <b>CSV</b> і переписав його обробку.</li>
-							<li>Оптимізував програму асинхронними методами та словниками.
-								<br>Для тестування швидкості було взято <b>.locres</b> файл на <b>107233</b> рядка з <b>мільйоном слів</b>.
-								<br><b>UE4 Localizations Tool 2.7</b>:
-								<br>Відкриття <b>.locres: 28 с 567 мс</b>; Імпорт <b>csv: 2 с 983 мс</b>; Збереження <b>.locres: 2 хв 49 с 350 мс</b>.
-								<br><b>UE Localizations Tool 2.7.8</b>:
-								<br>Відкриття <b>.locres: 1 с 283 мс</b>; Імпорт <b>csv: 2 с 567 мс</b>; Збереження <b>.locres: 2 с 750 мс</b>.
-								<br>Відкриття стало приблизно на <b>95,5% швидшим</b>.
-								<br>Імпорт став приблизно на <b>13,9% швидшим</b>.
-								<br>Збереження стало приблизно на <b>98,4% швидшим</b>.</li>
-							<li>Додав підтримку <b>.locres v4 (Stellar Blade)</b>.</li>
-							<li>Додав імпорт <b>TXT</b> за <b>ID</b> (за проханням <b>Aedan</b>).</li>
-							<li>Додав експорт <b>CSV/TXT</b> тільки вибраних рядків (за проханням <b>volorus</b>).</li>
-							<li>Додав підрахунок слів.</li>
-							<li>Переписав обробку <b>.locres</b>.</li>
-							<li>Покращив інтерфейс.</li>
-							<li>Переклав українською.</li>
-							<li>Виправив і додав статусні повідомлення у багатьох місцях.</li>
-							<li>Виправив виявлення тексту у <b>uasset</b>. В одному файлі зустрічаються два різні формати структури даних. Реалізував двопрохідний алгоритм обробки файлу.</li>
-						</p>
-					</details>
-					<details>
-						<summary>Проблеми форку і оригінальної програми</summary>
-						<p>
-							<li>Витирає певну кількість рядків у <b>locres</b> файлі після збереження: <b><a target="_blank" href="https://github.com/amrshaheen61/UE4LocalizationsTool/issues/52">доказ #1</a></b>, <b><a target="_blank" href="ue/ue4loctool_bug.mp4">доказ #2</a></b> (виправлено в <b>UELT</b>).</li>
-							<li>Не може дістати деякий текст з <b>uasset/umap</b> файлів (виправлено в <b>UELT</b>).</li>
-							<li>Дістає мусорні рядки з <b>uasset/umap</b> файлів, які не відносяться до фактичного тексту гри (виправлено в <b>UELT</b>).</li>
-							<li>Спотворює структуру <b>uasset/umap</b> файлів після збереження (виправлено в <b>UELT</b>).</li>
-							<li>Не підтримує рідкісні та складні структури <b>uasset</b> файлів (підтримується в <b>UELT</b>).</li>
-							<li>Не підтримує <b>uasset/umap</b> файли з <b>Unreal Engine 5.6+</b> (підтримується в <b>UELT</b>).</li>
-						</p>
-					</details>
-					
-				<li><b><a target="_blank" href="tools/CSVMergerTool.exe">CSV Merger Tool 1.3</a></b> — авторський інструмент для об’єднання перекладу з новим <b>CSV</b> файлом.
-					<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Підтримку припинено</strong>
-							Напрацювання об’єднано з новим інструментом <b>UELT</b>.
-						</div>
-					</div>
-				</li>
-				
+
 				<li><b><a target="_blank" href="tools/UAssetFontTool.exe">UAsset Font Tool 1.2</a></b> — авторський інструмент для заміни <b>ttf/otf</b> чи <b>swf</b> шрифту у <b>uasset+uexp</b> файлах.</li>
 				
 				<li><b>FModel Text Searcher</b> — власний форк <b><a target="_blank" href="https://github.com/4sval/FModel">FModel</a></b> з функцією пошуку тексту по всіх файлах.
@@ -1454,23 +1414,86 @@ details > *:not(summary) {
 					</div>
 				</li>
 				
-				<li><b><a target="_blank" href="https://github.com/hikarosato/UELT">UELT</a></b> — авторський інструмент, глибоко переосмислений <b>UE Localization Tool</b>, інтерфейс створено з нуля, логіку роботи суттєво перероблено й розширено, позбавлений проблем попередників, використовує модифіковані сторонні бібліотеки. Підтримуватись буде <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (Обмежена підтримка через <b>Proton</b>.
-				
-				<div class="warning-box">
-						<div class="warning-dot"></div>
-						<div class="warning-text">
-							<strong>Підтримку припинено</strong>
-							Напрацювання об’єднано з новим інструментарієм <b>Kraken</b>.
-						</div>
-					</div>
-				
-				</li>
-				
 				<li><b><a target="_blank" href="tools/uFontTool.exe">uFontTool 1.1</a></b> — авторський інструмент для роботи з <b>ufont</b> файлами починаючи з <b>Unreal Engine 5.6</b>.</li>
 				
 				<li><b><a target="_blank" href="tools/LocMetaTool.exe">LocMetaTool 1.1</a></b> — авторський інструмент для роботи з <b>locmeta</b> файлами. Підтримується перетягування <b>locmeta/json</b>, конвертація між <b>0, 1</b> і <b>2</b> версіями.</li>
 				
 				<li><b><a target="_blank" href="https://github.com/hikarosato/Leviathan">Leviathan</a></b> — авторський інструмент для пошуку <b>AES</b> ключа <b>Unreal Engine</b> ігор.</li>
+				
+					<details>
+						<summary>Застарілі інструменти</summary>
+						<p>
+
+							<li><b><a target="_blank" href="tools/UELocalizationTool.exe">UE Localization Tool 2.8.6</a></b> — власний форк <b><a target="_blank" href="https://github.com/amrshaheen61/UE4LocalizationsTool">UE4LocalizationsTool</a></b> зі швидшою роботою, виправленням помилок і новим функціоналом.</li>
+							
+								<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Підтримку форку припинено</strong>
+										Подальше використання на свій страх і ризик.
+									</div>
+								</div>
+								
+								<details>
+									<summary>Деталі форку</summary>
+									<p>
+										<li>Змінив бібліотеку для <b>CSV</b> і переписав його обробку.</li>
+										<li>Оптимізував програму асинхронними методами та словниками.
+											<br>Для тестування швидкості було взято <b>.locres</b> файл на <b>107233</b> рядка з <b>мільйоном слів</b>.
+											<br><b>UE4 Localizations Tool 2.7</b>:
+											<br>Відкриття <b>.locres: 28 с 567 мс</b>; Імпорт <b>csv: 2 с 983 мс</b>; Збереження <b>.locres: 2 хв 49 с 350 мс</b>.
+											<br><b>UE Localizations Tool 2.7.8</b>:
+											<br>Відкриття <b>.locres: 1 с 283 мс</b>; Імпорт <b>csv: 2 с 567 мс</b>; Збереження <b>.locres: 2 с 750 мс</b>.
+											<br>Відкриття стало приблизно на <b>95,5% швидшим</b>.
+											<br>Імпорт став приблизно на <b>13,9% швидшим</b>.
+											<br>Збереження стало приблизно на <b>98,4% швидшим</b>.</li>
+										<li>Додав підтримку <b>.locres v4 (Stellar Blade)</b>.</li>
+										<li>Додав імпорт <b>TXT</b> за <b>ID</b> (за проханням <b>Aedan</b>).</li>
+										<li>Додав експорт <b>CSV/TXT</b> тільки вибраних рядків (за проханням <b>volorus</b>).</li>
+										<li>Додав підрахунок слів.</li>
+										<li>Переписав обробку <b>.locres</b>.</li>
+										<li>Покращив інтерфейс.</li>
+										<li>Переклав українською.</li>
+										<li>Виправив і додав статусні повідомлення у багатьох місцях.</li>
+										<li>Виправив виявлення тексту у <b>uasset</b>. В одному файлі зустрічаються два різні формати структури даних. Реалізував двопрохідний алгоритм обробки файлу.</li>
+									</p>
+								</details>
+								<details>
+									<summary>Проблеми форку і оригінальної програми</summary>
+									<p>
+										<li>Витирає певну кількість рядків у <b>locres</b> файлі після збереження: <b><a target="_blank" href="https://github.com/amrshaheen61/UE4LocalizationsTool/issues/52">доказ #1</a></b>, <b><a target="_blank" href="ue/ue4loctool_bug.mp4">доказ #2</a></b> (виправлено в <b>UELT</b>).</li>
+										<li>Не може дістати деякий текст з <b>uasset/umap</b> файлів (виправлено в <b>UELT</b>).</li>
+										<li>Дістає мусорні рядки з <b>uasset/umap</b> файлів, які не відносяться до фактичного тексту гри (виправлено в <b>UELT</b>).</li>
+										<li>Спотворює структуру <b>uasset/umap</b> файлів після збереження (виправлено в <b>UELT</b>).</li>
+										<li>Не підтримує рідкісні та складні структури <b>uasset</b> файлів (підтримується в <b>UELT</b>).</li>
+										<li>Не підтримує <b>uasset/umap</b> файли з <b>Unreal Engine 5.6+</b> (підтримується в <b>UELT</b>).</li>
+									</p>
+								</details>
+								
+							<li><b><a target="_blank" href="tools/CSVMergerTool.exe">CSV Merger Tool 1.3</a></b> — авторський інструмент для об’єднання перекладу з новим <b>CSV</b> файлом.
+								<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Підтримку припинено</strong>
+										Напрацювання об’єднано з новим інструментом <b>UELT</b>.
+									</div>
+								</div>
+							</li>
+							
+							<li><b><a target="_blank" href="https://github.com/hikarosato/UELT">UELT</a></b> — авторський інструмент, глибоко переосмислений <b>UE Localization Tool</b>, інтерфейс створено з нуля, логіку роботи суттєво перероблено й розширено, позбавлений проблем попередників, використовує модифіковані сторонні бібліотеки. Підтримуватись буде <b>Windows</b> (мінімум <b>Windows 10 1607</b>) і <b>Linux</b> (Обмежена підтримка через <b>Proton</b>.
+							
+							<div class="warning-box">
+									<div class="warning-dot"></div>
+									<div class="warning-text">
+										<strong>Підтримку припинено</strong>
+										Напрацювання об’єднано з новим інструментарієм <b>Kraken</b>.
+									</div>
+								</div>
+							
+							</li>
+					
+						</p>
+					</details>
 				
 				</ul>
 			<h2>Поради</h2>
