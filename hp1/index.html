@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гаррі Поттер і філософський камінь — українізатор Xbox версії</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+  :root {
+    --night: #0d1020;
+    --night-2: #151a30;
+    --ink: #e9e4d6;
+    --muted: #9a9cb0;
+    --gold: #c9a45c;
+    --stone: #b3202e;
+    --line: #2a3050;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --night: #f3efe4;
+      --night-2: #e8e2d2;
+      --ink: #1b1d2e;
+      --muted: #5d5f73;
+      --gold: #8a6a24;
+      --stone: #a31826;
+      --line: #cfc7b0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--night); }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font: 400 1.125rem/1.65 "Alegreya Sans", system-ui, sans-serif;
+    background: radial-gradient(ellipse at 50% -10%, var(--night-2), var(--night) 60%);
+    min-height: 100vh;
+  }
+  main { max-width: 80rem; margin: 0 auto; padding: 2rem 1.5rem 5rem; }
+  h1, h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0; }
+
+  header { text-align: center; }
+  .stone {
+    display: block; width: 96px; height: 96px; margin: 0 auto 0;
+    filter: drop-shadow(0 0 18px color-mix(in srgb, var(--stone) 60%, transparent));
+    animation: glow 4s ease-in-out infinite;
+  }
+  @keyframes glow {
+    50% { filter: drop-shadow(0 0 34px color-mix(in srgb, var(--stone) 85%, transparent)); }
+  }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); }
+  .sub { color: var(--gold); font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 1.6rem; margin: .6rem 0 0; }
+  .lead { margin: 1rem auto 0; max-width: 38rem; color: var(--muted); }
+
+  section { margin-top: 2rem; }
+  h2 { font-size: 1.9rem; padding-bottom: .6rem; border-bottom: 1px solid var(--line); margin-bottom: 1.5rem; }
+
+  ol { margin: 0; padding-left: 1.4rem; }
+  ol li { margin-bottom: 1rem; padding-left: .3rem; }
+  ol li::marker { color: var(--gold); font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: 1.2em; font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+  code { font: 0.95em ui-monospace, Consolas, monospace; background: var(--night-2); padding: .1em .4em; border-radius: 3px; }
+
+.shots { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 40rem) { .shots { grid-template-columns: 1fr; } }
+  figure { margin: 0; }
+  figure img, .ph {
+    display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain;
+    border: 1px solid var(--line); border-radius: 4px; background: var(--night-2);
+  }
+  .ph { display: grid; place-items: center; color: var(--muted); font-size: .95rem; border-style: dashed; }
+  figcaption { color: var(--muted); font-size: .95rem; margin-top: .5rem; }
+
+  footer { margin-top: 4rem; text-align: center; color: var(--muted); font-size: 1.3rem; }
+
+  a { color: var(--gold); }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .stone { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+
+    <h1>Гаррі Поттер і філософський камінь</h1>
+	<svg class="stone" viewBox="0 0 100 100" aria-hidden="true" stroke="#3d070e" stroke-width=".8" stroke-linejoin="round">
+      <polygon points="50,48 14,52 30,16" fill="#8e1722"/>
+      <polygon points="50,48 30,16 62,6" fill="#e0505e"/>
+      <polygon points="50,48 62,6 86,24" fill="#b3202e"/>
+      <polygon points="50,48 86,24 90,60" fill="#8a1220"/>
+      <polygon points="50,48 90,60 66,90" fill="#5c0f18"/>
+      <polygon points="50,48 66,90 28,86" fill="#6f1019"/>
+      <polygon points="50,48 28,86 14,52" fill="#9a1a27"/>
+      <polygon points="38,26 56,14 52,34" fill="#ff9aa4" fill-opacity=".45" stroke="none"/>
+    </svg>
+    <p class="sub">Українізатор Xbox версії</p>
+    <p class="lead">Термінологія запозичена з офіційного перекладу книг від <b>«А-БА-БА-ГА-ЛА-МА-ГИ»</b>.<br>Автори: <b><a target="_blank" href="https://youtube.com/@emyletsplay">Emy Plays</a></b> та <b><a target="_blank" href="https://hikarosato.github.io/">Галицький Розбишака</a></b><br><a target="_blank" href="https://send.monobank.ua/jar/9Cro8vkadf">Подякувати перекладачці</a></b></p>
+  </header>
+
+  <section>
+    <h2>Встановлення на статичну рекомпіляцію для ПК</h2>
+    <ol>
+	
+      <li>Завантажте <b><a target="_blank" href="https://github.com/MiddleDucky/HP-PS-Xbox-Recomp/releases">останню версію</a></b> статичної рекомпіляції. Потрібна саме <code>PAL</code> версія, вона ж <b>європейська</b>.</li>
+	  
+      <li>Розпакуйте повністю архів у довільну теку:
+	  <br><center><img src="1.png" style="max-width: auto; height: 150px;"></center></li>
+	  
+      <li>Завантажте <b><a target="_blank" href="https://mega.nz/folder/aJBlAJ5Y#wWKG9sgRG5l5rMRjqh9ROw">архів</a></b> із образом гри й помістіть його у теку <code>game</code>, заздалегідь створивши її:
+	  <br><center><img src="2.png" style="max-width: auto; height: 200px;"></center></li>
+      
+	  <li>Запустіть <code>HPPS-Recomp.exe</code> й налаштуйте під себе покращення та параметри. Рекомендовано:
+	  <br><center><img src="3.png" style="max-width: auto; height: 350px;"> <img src="4.png" style="max-width: auto; height: 350px;"></center>
+	  <br>Виставте <code>Aspect ratio</code> й <code>Display mode</code>:
+	  <br><center><img src="5.png" style="max-width: auto; height: 200px;"></center>
+	  <br>Приберіть прапорець із <code>Use controller</code>, щоб вимкнути ґеймпад і грати з клавіатурою й мишею:
+	  <br><center><img src="7.png" style="max-width: auto; height: 180px;"></center></li>
+	  
+	  <li>Натискайте <b>Play</b> та грайте.</li>
+
+    </ol>
+  </section>
+
+  <section>
+    <h2>Знятки</h2>
+    <div class="shots">
+      <figure>
+        <img src="game1.png">
+      </figure>
+      <figure>
+        <img src="game2.png">
+      </figure>
+      <figure>
+        <img src="game3.png">
+      </figure>
+	  <figure>
+        <img src="game4.png">
+      </figure>
+	  <figure>
+        <img src="game5.png">
+      </figure>
+	  <figure>
+        <img src="game6.png">
+      </figure>
+    </div>
+  </section>
+
+  <footer>
+    Неофіційний фанатський проєкт. Гра належить її правовласникам.
+  </footer>
+
+</main>
+</body>
+</html>
